@@ -1,0 +1,7 @@
+exclude any quotations when inputting commands
+In order to run the program:
+enter "cd scc210-2324-grp-24" into the command line
+enter "mvn clean" into the command line
+enter "mvn compile" into the command line
+enter "mvn package" into the command line
+enter "java -cp target/scc210-2324-grp-24-1.0-SNAPSHOT.jar src/main/java/Toolbar/Toolbar3.java" into the command line
